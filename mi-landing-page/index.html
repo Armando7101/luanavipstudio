@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luana VIP Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Archivo de Estilos Externo -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="header-container">
+
+            <div class="logo">
+                <a href="#inicio" aria-label="Ir al inicio">
+                    <img src="images/luana_logo.png" alt="Luana VIP Studio" class="logo-img" />
+                </a>
+            </div>
+
+            <nav aria-label="Navegación principal" class="nav-desktop">
+                <a href="#servicios" class="nav-link">Services</a>
+                <a href="#sobre-mi" class="nav-link">About me</a>
+                <a href="#opiniones" class="nav-link">Reviews</a>
+                <a href="#agendar" class="btn-book-nav">Book Now</a>
+            </nav>
+
+            <a href="#agendar" class="btn-mobile-only">Book Now</a>
+
+        </div>
+    </header>
+
+    <!-- ════════════════ HERO ════════════════ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="container hero-container">
+
+            <!-- Texto -->
+            <div class="hero-content">
+                <p class="badge">
+                    ✂ Family Hair Salon · Professional
+                </p>
+
+                <h1 id="hero-title" class="hero-title">
+                    Specializing in kid's haircuts, and styling<br />
+                    <span class="text-amber">for the whole family.</span>
+                </h1>
+
+                <div class="hero-actions">
+                    <a href="#agendar" class="btn btn-amber btn-lg">
+                        Book an Appointment
+                    </a>
+                    <a href="#servicios" class="btn btn-outline btn-lg">
+                        Services
+                    </a>
+                </div>
+            </div>
+
+            <!-- Foto hero principal -->
+            <div class="hero-image-wrapper">
+
+                <div class="hero-column-item">
+                    <div class="hero-image-container gold-frame-wrapper">
+                        <img src="images/1st pic.png" alt="Corte de cabello profesional realizado en Luana VIP Studio"
+                            class="img-responsive img-placeholder" />
+                    </div>
+
+                    <div class="floating-rating">
+                        <span class="rating-star" aria-hidden="true">⭐</span>
+                        <div class="rating-content">
+                            <p class="rating-value">4.9 / 5.0</p>
+                            <p class="rating-text">+2000 clients</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-column-item">
+                    <a href="https://maps.google.com/?q=60+4th+St+SW,+Winter+Haven,+FL" target="_blank"
+                        rel="noopener noreferrer" class="hero-map-link" aria-label="Ver ubicación en Google Maps">
+                        <div class="hero-image-container map-container gold-frame-wrapper">
+                            <img src="images/mapa.png" alt="Mapa de ubicación de Luana VIP Studio"
+                                class="img-responsive img-placeholder" />
+                        </div>
+
+                        <div class="floating-location">
+                            <span class="location-icon" aria-hidden="true">📍</span>
+                            <div class="location-content">
+                                <p class="location-title">Location</p>
+                                <p class="location-text">60 4th St SW, <br /> Winter Haven, FL</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ════════════════ SERVICIOS ════════════════ -->
+    <section id="servicios" class="services-section" aria-labelledby="servicios-title">
+        <div class="container">
+
+            <div class="section-header">
+                <h2 id="servicios-title" class="section-title">My Services</h2>
+                <p class="section-description">
+                    Transparent pricing, no surprises. For the little ones and you.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Servicios -->
+            <div class="services-grid">
+
+                <!-- Servicio 1 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/corteclasico.png" alt="Kids' Haircuts" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                        <span class="card-badge">Most popular</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Classic Kid Haircut</h3>
+                        <p class="card-price">$30</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+                <!-- Servicio 2 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/adulto1.png" alt="Adult Haircuts" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Adult Haircut</h3>
+                        <p class="card-price">$35</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+                <!-- Servicio 3 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/peinado1.png" alt="Special Styling" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Girls' Hairstyles</h3>
+                        <p class="card-price">Starting at $18</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+                <!-- Servicio 4 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/bangs.png" alt="Braids" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Bang Trim & Styling</h3>
+                        <p class="card-price">$15</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+                <!-- Servicio 5 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/shampoo.png" alt="Color & Highlights" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Shampoo</h3>
+                        <p class="card-price">$10</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+                <!-- Servicio 6 -->
+                <article class="card card-cream">
+                    <div class="card-image-wrapper">
+                        <img src="images/blowout.png" alt="Blowout" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback">📸 Foto</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Women & Girls' Blowouts</h3>
+                        <p class="card-price">$20</p>
+                        <a href="#agendar" class="btn btn-navy btn-card">Book</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- ════ GALERÍA DE TRABAJOS ════ -->
+            <div class="gallery-wrapper">
+                <div class="section-header text-center">
+                    <h3 class="gallery-title">Some of My Work</h3>
+                    <p class="gallery-subtitle">Real results from real clients</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria1.png" alt="Work 1" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 1</div>
+                    </div>
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria2.png" alt="Work 2" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 2</div>
+                    </div>
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria3.png" alt="Work 3" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 3</div>
+                    </div>
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria4.png" alt="Work 4" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 4</div>
+                    </div>
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria5.png" alt="Work 5" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 5</div>
+                    </div>
+                    <div class="gallery-item gold-frame-wrapper">
+                        <img src="images/galeria6.png" alt="Work 6" class="img-responsive img-placeholder"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback gallery-fallback-text">📸 6</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ════════════════ SOBRE MÍ ════════════════ -->
+    <section id="sobre-mi" class="about-section" aria-labelledby="sobre-mi-title">
+        <div class="container container-narrow">
+
+            <div class="about-card">
+                <div class="about-grid">
+
+                    <!-- Foto del profesional -->
+                    <div class="about-image-wrapper gold-frame-wrapper">
+                        <img src="images/mypic.png" alt="Foto de Luana, estilista profesional"
+                            class="img-responsive img-placeholder profile-img"
+                            onerror="this.style.display='none'; this.parentElement.querySelector('.fallback').style.display='flex';" />
+                        <div class="fallback img-placeholder hidden-fallback profile-fallback">
+                            📸 Tu foto personal aquí<br />(reemplaza src="images/mypic.png")
+                        </div>
+                    </div>
+
+                    <!-- Texto -->
+                    <div class="about-content">
+                        <p class="section-subtitle">About me</p>
+                        <h2 id="sobre-mi-title" class="about-name">Hi, I'm Luana</h2>
+                        <p class="about-description">
+                            Professional hair stylist with over <strong class="text-navy">20 years of
+                                experience</strong> in both children's and adults' haircuts. I specialize in creating a
+                            comfortable, relaxed environment for kids where the whole family feels welcome.
+                        </p>
+
+                        <!-- Badges -->
+                        <div class="about-badges">
+                            <span class="badge-dark">✂ +20 years of experience</span>
+                            <span class="badge-dark">👨‍👩‍👧 Kids' haircut specialist</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ════════════════ AGENDAMIENTO ════════════════ -->
+    <section id="agendar" class="booking-section" aria-labelledby="agendar-title">
+        <div class="container container-narrow">
+
+            <div class="section-header text-center">
+                <p class="section-subtitle">Book your visit</p>
+            </div>
+
+            <div class="booking-grid">
+
+                <!-- Horarios -->
+                <div class="booking-info-cards">
+                    <div class="info-card">
+                        <h3 class="info-card-title">🕐 Hours</h3>
+                        <ul class="hours-list">
+                            <li>
+                                <span>Monday — Friday</span>
+                                <span class="text-bold text-cream">9:00 — 19:00</span>
+                            </li>
+                            <li>
+                                <span>Saturday</span>
+                                <span class="text-bold text-cream">9:00 — 17:00</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- SMS CTA -->
+                <div class="sms-cta-box">
+                    <div class="sms-icon" aria-hidden="true">📅</div>
+                    <h3 class="sms-title">Book an Appointment</h3>
+
+                    <!-- El botón ahora abre tu GlossGenius directamente en una pestaña nueva limpia -->
+                    <a href="https://luanavipstudio.glossgenius.com/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-amber btn-xl booking-btn"
+                        style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+                        <svg class="sms-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" height="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        Book Online Now
+                    </a>
+
+                    <p class="phone-wrapper">
+                        <span class="phone-link">Quick, easy & secure</span>
+                    </p>
+                </div>
+
+                <div id="booking-modal" class="booking-modal-overlay">
+                    <div class="booking-modal-content">
+                        <button id="close-booking" class="booking-modal-close"
+                            aria-label="Close booking">&times;</button>
+
+                        <iframe src="https://vipstudiobylua.glossgenius.com/" class="booking-iframe"
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════ FOOTER ════════════════ -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p class="footer-brand">
+                <span class="text-bold text-white">Luana VIP Studio</span> &nbsp;·&nbsp; Professional Hair Stylist
+            </p>
+            <p class="footer-copy">© 2026 Luana VIP Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+</body>
+
+</html>
