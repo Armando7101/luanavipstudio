@@ -3,11 +3,11 @@
    ========================================================================== */
 :root {
     /* Paleta cromática corporativa */
-    --navy: #1A2744;
+    --navy: #FFFFFF;
     --amber: #4cbbbb;
     --amber-dark: #3a9e9e;
     --cream: #FFFFFF;
-    --stone: #D6EEF0;
+    --stone: #111112;
     --muted: #6B7280;
     --gold: #C9A84C;
     --gray-bg: #f4f5f0;
@@ -32,9 +32,8 @@ html {
 
 .navbar {
     width: 100%;
-    background-color: #FFFFFF;
+    background-color: #0C0C0C;
     border-b: 1px solid #D6EEF0;
-    /* Tu color stone */
     position: sticky;
     top: 0;
     z-index: 50;
@@ -45,8 +44,8 @@ body {
     font-family: var(--font-body);
     font-size: 18px;
     line-height: 1.7;
-    color: var(--navy);
-    background-color: var(--cream);
+    color: #111112;
+    background-color: #111112;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -113,7 +112,7 @@ img {
 
 /* Utilidades de Texto */
 .text-amber {
-    color: #4cbbbb;
+    color: #C9A84C;
     /* Tu color amber */
 }
 
@@ -194,31 +193,30 @@ img {
 
 /* Modificadores de Botón */
 .btn-navy {
-    background-color: var(--navy);
+    background-color: #111112;
     color: var(--cream);
 }
 
 .btn-navy:hover {
-    background-color: var(--amber);
+    background-color: #C9A84C;
 }
 
 .btn-amber {
-    background-color: #4cbbbb;
+    background-color: #C9A84C;
     color: #FFFFFF;
 }
 
 .btn-amber:hover {
-    background-color: var(--amber-dark);
+    background-color: #C9A84C;
 }
 
 .btn-outline {
-    border: 2px solid #1A2744;
-    color: #1A2744;
-    background-color: transparent;
+    color: #FFFFFF;
+    background-color: #111112;
 }
 
 .btn-outline:hover {
-    background-color: var(--navy);
+    background-color: #C9A84C;
     color: var(--cream);
 }
 
@@ -242,7 +240,7 @@ img {
 .badge-dark {
     display: inline-block;
     background-color: var(--navy);
-    color: var(--cream);
+    color: #111112;
     font-size: 14px;
     font-weight: 600;
     padding: 8px 16px;
@@ -254,7 +252,7 @@ img {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.5px;
-    color: #4ac2ba;
+    color: #C9A84C;
     margin: 0;
 }
 
@@ -327,9 +325,8 @@ img {
 }
 
 .btn-mobile-only {
-    background-color: #1A2744;
-    /* Tu color navy */
-    color: #FFFFFF;
+    background-color: #FFFFFF;
+    color: #111112;
     font-size: 14px;
     font-weight: 700;
     padding: 8px 16px;
@@ -553,8 +550,8 @@ img {
 
 /* 2. VARIANTES DE COLOR (¡Aquí eliminamos el beige molesto!) */
 .card-cream {
-    background-color: #ffffff; 
-    border: 1px solid rgba(0, 0, 0, 0.06);
+    background-color: #4cbbbb; 
+    border: 0px solid rgba(0, 0, 0, 0.00);
 }
 
 .card-navy {
@@ -571,7 +568,7 @@ img {
     top: auto; 
     right: auto; 
     
-    background-color: var(--amber);
+    background-color: #D4AF37;
     color: var(--cream);
     text-transform: uppercase;
     
@@ -801,7 +798,7 @@ img {
 
 /* Agendamiento (Booking) */
 .booking-section {
-    background-color: var(--navy);
+    background-color: #111112;
     padding-top: 20px;
     padding-bottom: 96px;
 }
@@ -920,6 +917,15 @@ img {
     box-sizing: border-box;
 }
 
+.btn-book-nav {
+    background-color: #FFFFFF;
+    color: #111112;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
 /* El icono SVG dentro del botón */
 .sms-svg {
     flex-shrink: 0;
@@ -935,7 +941,7 @@ img {
 }
 
 .phone-link {
-    color: var(--amber);
+    color: #C9A84C;
     font-weight: 700;
     text-decoration: none;
     font-size: 18px;
@@ -1033,7 +1039,6 @@ img {
         width: auto;
     }
 
-    /* Header */
     .nav-desktop {
         display: flex;
         align-items: center;
@@ -1041,22 +1046,13 @@ img {
     }
 
     .nav-link {
-        color: #1A2744;
+        color: #FFFFFF;
         text-decoration: none;
         font-weight: 600;
     }
 
-    .btn-book-nav {
-        background-color: #1A2744;
-        color: #FFFFFF;
-        padding: 10px 20px;
-        border-radius: 8px;
-        text-decoration: none;
-        font-weight: 700;
-    }
-
     .nav-link:hover {
-        color: var(--amber);
+        color: #C9A84C;
     }
 
     .btn-mobile-only {
@@ -1174,11 +1170,17 @@ img {
     display: flex;
     flex-direction: column;
     height: 100%;
-    /* Obliga a todas a medir lo mismo en la fila */
     border-radius: 12px;
     overflow: hidden;
     background-color: #ffffff;
 }
+
+.services-grid .card:nth-child(1) { background-color: #70859B; }
+.services-grid .card:nth-child(2) { background-color: #70859B; }
+.services-grid .card:nth-child(3) { background-color: #E3BAB2; }
+.services-grid .card:nth-child(4) { background-color: #E3BAB2; }
+.services-grid .card:nth-child(5) { background-color: #F2E8E2; }
+.services-grid .card:nth-child(6) { background-color: #F2E8E2; }
 
 /* ==========================================================================
    GALERÍA DE SERVICIOS: ELIMINACIÓN DEL CUADRO BEIGE INTRUSO
