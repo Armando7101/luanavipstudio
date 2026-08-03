@@ -1,4 +1,10 @@
 @font-face {
+  font-family: 'Blacksword';
+  src: url('fonts/Blacksword.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Zeantry';
   src: url('fonts/Zeantry.otf') format('opentype');
   font-display: swap;
@@ -134,9 +140,8 @@ img {
     display: none !important;
 }
 
-/* Utilidades de Texto */
 .text-amber {
-    color: #1A2744;
+    color: #111112;
 
 }
 
@@ -243,7 +248,7 @@ img {
 
 .btn-outline {
     color: #FFFFFF;
-    background-color: #111112;
+    background-color: #2B2B2B;
 }
 
 .btn-outline:hover {
@@ -294,7 +299,7 @@ img {
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: #FFFFFF;
-    margin: 0;
+    margin: 2vh;
 }
 
 .booking-main-title {
@@ -339,14 +344,12 @@ img {
 }
 
 .header-container {
+    background-color: #111112;
     display: flex;
     justify-content: space-between;
-    /* Empuja logo a la izquierda y botón a la derecha */
     align-items: center;
     padding: 12px 16px;
-    /* Espaciado interno para que respire */
     max-width: 1152px;
-    /* max-w-6xl */
     margin: 0 auto;
 }
 
@@ -356,8 +359,7 @@ img {
 }
 
 .logo-img {
-    height: 40px;
-    /* Tamaño controlado para móvil */
+    height: 6.5vh;
     width: auto;
     display: block;
 }
@@ -401,11 +403,10 @@ img {
 }
 
 .hero-title {
-    font-family: 'Literata-Bold', serif;
-    font-size: 28px;
-    /* Tamaño ideal para celulares de 360px */
+    font-family: 'Blacksword', serif;
+    font-size: 3.5vh;
     line-height: 1.25;
-    color: #1A2744;
+    color: #111112;
     margin-bottom: 16px;
     font-weight: 800;
 }
@@ -537,8 +538,31 @@ img {
 }
 
 /* Servicios */
+
+.services-section .services-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding: 12px 16px 24px 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.services-section .services-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.services-section .services-grid .card {
+    flex: 0 0 220px;
+    width: 220px;
+    scroll-snap-align: start;
+}
+
+
 .services-section {
-    background-color: #0F0F0F;
+    background-color: #2B2B2B;
     padding-top: 20px;
     padding-bottom: 96px;
 }
@@ -548,15 +572,6 @@ img {
     margin-right: auto;
 }
 
-.services-grid {
-    display: grid;
-    /* Cambiamos de 1fr a 2 columnas iguales en móvil */
-    grid-template-columns: repeat(2, 1fr);
-    /* Reducimos el espacio a 12px para que se adapte perfectamente al ancho de 360px */
-    gap: 12px;
-}
-
-/* Ajusta el botón Book para que mantenga proporciones estilizadas */
 .services-grid .btn-card {
     font-size: 12px;
     padding: 6px 12px;
@@ -565,10 +580,6 @@ img {
     box-sizing: border-box;
 }
 
-/* Tarjeta individual */
-/* ==========================================================================
-   ESTILOS DE TARJETA (CARD) OPTIMIZADOS - COMPLETO
-   ========================================================================== */
 
 /* 1. ESTRUCTURA BASE UNIFICADA */
 .card, 
@@ -675,7 +686,7 @@ img {
 .about-section {
     background-color: #EBE8E2;
     padding-top: 96px;
-    padding-bottom: 96px;
+    padding-bottom: 5vh;
 }
 
 .about-card {
@@ -686,6 +697,7 @@ img {
 }
 
 .about-grid {
+    background-color: #2B2B2B;
     display: flex;
     flex-direction: column;
 }
@@ -705,6 +717,7 @@ img {
 }
 
 .about-content {
+    background-color: #2B2B2B;
     padding: 40px;
     display: flex;
     flex-direction: column;
@@ -833,9 +846,9 @@ img {
 
 /* Agendamiento (Booking) */
 .booking-section {
-    background-color: #111112;
+    background-color: #2B2B2B;
     padding-top: 20px;
-    padding-bottom: 96px;
+    padding-bottom: 5vh;
 }
 
 .section-header {
@@ -989,7 +1002,7 @@ img {
 
 /* Footer */
 .site-footer {
-    background-color: var(--gray-dark);
+    background-color: #111112;
     color: var(--muted);
     padding-top: 32px;
     padding-bottom: 32px;
@@ -1434,5 +1447,46 @@ img {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+
+/* Contenedor padre oculta las fotos fuera de pantalla */
+.gallery-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+/* La grilla pasa a ser una tira horizontal continua */
+.gallery-wrapper .gallery-grid {
+    display: flex;
+    width: max-content;
+    gap: 16px;
+    padding: 12px 0;
+    
+    /* Animación continua de 20 segundos */
+    animation: gallery-scroll 20s linear infinite;
+}
+
+/* Pausa suave cuando el usuario toca o pasa el mouse por encima */
+.gallery-wrapper .gallery-grid:hover {
+    animation-play-state: paused;
+}
+
+/* Ajustes limpios por cada tarjeta */
+.gallery-wrapper .gallery-item {
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    width: 180px;      /* Ancho de cada foto en la tira */
+    flex-shrink: 0;   /* Evita que Flexbox encoja las fotos */
+}
+
+@keyframes gallery-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-50% - 8px)); 
     }
 }
