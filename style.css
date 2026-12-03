@@ -1490,3 +1490,131 @@ img {
         transform: translateX(calc(-50% - 8px)); 
     }
 }
+
+
+.services-cta {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.btn-view-all {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    border-radius: 999px;
+    border: 1.5px solid #e5b887;
+    color: #ffffff;
+    background-color: transparent;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-view-all:hover {
+    background-color: #e5b887;
+    color: #111111;
+}
+
+/* Página completa de servicios (services.html) */
+.all-services-page {
+    min-height: 100vh;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.back-nav {
+    margin-bottom: 1.5rem;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    border: 1.5px solid #e5b887;
+    color: #ffffff;
+    background-color: transparent;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-back:hover {
+    background-color: #e5b887;
+    color: #111111;
+    text-decoration: none;
+}
+
+/* Cuadrícula vertical responsive en services.html (sin scroll horizontal en móvil) */
+.services-grid-full {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    overflow-x: visible;
+}
+
+.services-grid-full .card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+}
+
+.services-grid-full .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-description {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0.5rem 0 1.2rem;
+    color: #1f2937;
+    flex-grow: 1;
+}
+
+
+
+/* Lista vertical de servicios en services.html (sin scroll horizontal) */
+.services-vertical-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.services-vertical-list .card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    flex: none;
+}
+
+.services-vertical-list .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.services-vertical-list .card-description {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0.5rem 0 1.2rem;
+    color: #1f2937;
+    flex-grow: 1;
+}
+
+/* En tablet/escritorio se muestran en columnas para aprovechar el espacio */
+@media (min-width: 768px) {
+    .services-vertical-list {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 100%;
+    }
+}
