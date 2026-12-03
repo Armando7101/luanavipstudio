@@ -344,7 +344,7 @@ img {
 }
 
 .header-container {
-    background-color: #111112;
+    background: radial-gradient(circle at top center, #2e1320 0%, #1c0b13 60%, #12060c 100%) !important;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -717,7 +717,7 @@ img {
 }
 
 .about-content {
-    background-color: #2B2B2B;
+    background: radial-gradient(circle at top center, #2e1320 0%, #1c0b13 60%, #12060c 100%) !important;
     padding: 40px;
     display: flex;
     flex-direction: column;
@@ -846,7 +846,7 @@ img {
 
 /* Agendamiento (Booking) */
 .booking-section {
-    background-color: #2B2B2B;
+    background: radial-gradient(circle at top center, #2e1320 0%, #1c0b13 60%, #12060c 100%) !important;
     padding-top: 20px;
     padding-bottom: 5vh;
 }
@@ -1286,7 +1286,8 @@ img {
 }
 
 /* Título compacto */
-.services-grid .card-title {
+.services-grid .card-title,
+.services-vertical-list .card-title {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 22px;
@@ -1617,4 +1618,24 @@ img {
         grid-template-columns: repeat(3, 1fr);
         max-width: 100%;
     }
+}
+
+
+
+.card-cream,
+.card-cream .card-body {
+    background-color: #f5efe6 !important;
+    background-image: none !important;
+}
+
+.card-cream {
+    border: 1.5px solid #e5b887 !important;
+}
+
+.card-cream .card-title {
+    color: #1a0c12 !important;
+}
+
+.card-cream .card-description {
+    color: #3d2c33 !important;
 }

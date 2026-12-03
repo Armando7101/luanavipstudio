@@ -1,0 +1,94 @@
+/* =========================================
+   TEMA NAVIDEÑO (Borrar o comentar en enero)
+   ========================================= */
+
+/* 1. Barra navideña elegante en la parte superior */
+body::before {
+    content: "✨ Happy Holidays! Book your festive look early ✨";
+    display: block;
+    width: 100%;
+    background: linear-gradient(90deg, #163a2a, #1f513b, #163a2a);
+    color: #f3d299;
+    text-align: center;
+    padding: 0.55rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e5b887;
+    box-sizing: border-box;
+}
+
+/* 2. Efecto sutil de nieve cayendo (no bloquea clics ni botones) */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    background-image:
+        radial-gradient(3px 3px at 15% 20%, rgba(255, 255, 255, 0.75) 50%, transparent 100%),
+        radial-gradient(2px 2px at 40% 60%, rgba(255, 255, 255, 0.6) 50%, transparent 100%),
+        radial-gradient(3px 3px at 70% 30%, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
+        radial-gradient(2px 2px at 85% 80%, rgba(255, 255, 255, 0.55) 50%, transparent 100%),
+        radial-gradient(2.5px 2.5px at 25% 85%, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
+        radial-gradient(2px 2px at 55% 10%, rgba(255, 255, 255, 0.6) 50%, transparent 100%);
+    background-size: 260px 260px;
+    animation: snowfall 14s linear infinite;
+}
+
+@keyframes snowfall {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 60px 260px;
+    }
+}
+
+/* 3. Brillo festivo sutil en las tarjetas */
+.card {
+    box-shadow: 0 6px 20px rgba(229, 184, 135, 0.18);
+}
+
+
+
+/* 4. Luces navideñas cálidas en el borde inferior del menú */
+header {
+    overflow: visible;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    height: 16px;
+    pointer-events: none;
+    z-index: 1000;
+    background-image:
+        /* Cable curvo sutil */
+        radial-gradient(ellipse 22px 6px at 22px 0, transparent 86%, rgba(229, 184, 135, 0.5) 90%, transparent 100%),
+        /* Bombillitos en dorado y blanco cálido */
+        radial-gradient(circle 4px at 11px 6px, #ffcccc 0%, #d62828 55%, transparent 100%),
+        radial-gradient(circle 4px at 33px 9px, #d8f3dc 0%, #2d6a4f 55%, transparent 100%);
+    background-size: 44px 16px;
+    background-repeat: repeat-x;
+    animation: fairyLightsTwinkle 2.2s ease-in-out infinite alternate;
+}
+
+@keyframes fairyLightsTwinkle {
+    0% {
+        opacity: 0.55;
+        filter: drop-shadow(0 0 2px rgba(255, 224, 140, 0.5));
+    }
+    100% {
+        opacity: 1;
+        filter: drop-shadow(0 0 6px rgba(255, 232, 160, 0.95));
+    }
+}
+
+/* Fondo vino oscuro / ciruela estilo GlossGenius */
+.services-section {
+    background: radial-gradient(circle at top center, #2e1320 0%, #1c0b13 60%, #12060c 100%) !important;
+}
